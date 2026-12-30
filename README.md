@@ -1,22 +1,20 @@
-### Olá, Sou Daniel Fernandes 🤙
+<img src="./banner.svg" width="100%" alt="Daniel Fernandes, Analista de Dados na Blip, certificado em IA pelo Google. SQL, Python, Power BI e chatbots com IA.">
 
-[![Linkedin](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/daniel-fernandes-649842ba/)
-[![Youtube](https://img.shields.io/badge/YouTube-FF0000?style=for-the-badge&logo=youtube&logoColor=white)](https://www.youtube.com/c/RegulusGames)
-[![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/regulusdan/)
-[![Twitch](https://img.shields.io/badge/Twitch-9146FF?style=for-the-badge&logo=twitch&logoColor=white)](https://www.twitch.tv/hildgaming/)
+Uso dados e inteligência artificial para apoiar decisões de negócio. Antes de trabalhar com dados, liderei operações de atendimento, então conheço os dois lados: o número no painel e a pessoa por trás dele.
 
-![Daniel GitHub stats](https://github-readme-stats.vercel.app/api?username=danielfdsantos&show_icons=true&theme=dracula)
+### Com o que eu trabalho
 
-## Contato Profissional 📧
+| Área | Ferramentas |
+|:--|:--|
+| Inteligência artificial | IA aplicada a dados, conteúdo e apps ([Google AI Professional Certificate](https://www.linkedin.com/in/daniel-fernandes-649842ba/details/certifications/)), chatbots |
+| Análise de dados | SQL, Python |
+| Visualização | Power BI |
+| Melhoria contínua | Lean Seis Sigma Yellow Belt |
 
-Danielfdsantos13@outlook.com
+### Projeto
 
-## Tecnologias em estudo 🦾
+**[EncontroVendasTabelas](https://github.com/danielfdsantos/EncontroVendasTabelas)**: script em Python que lê planilhas mensais de vendas e aponta quem passou da meta.
 
-<div style="display: inline_block"><br/>
- <img align="center" alt="html5" src="https://img.shields.io/badge/HTML-239120?style=for-the-badge&logo=html5&logoColor=white" />
- <img align="center" alt="html5" src="https://img.shields.io/badge/Python-14354C?style=for-the-badge&logo=python&logoColor=white" />
- <img align="center" alt="html5" src="https://img.shields.io/badge/Microsoft_SQL_Server-CC2927?style=for-the-badge&logo=microsoft-sql-server&logoColor=white" />
-  <img align="center" alt="html5" src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" />
-</div>
+### Vamos conversar
 
+[LinkedIn](https://www.linkedin.com/in/daniel-fernandes-649842ba/) · [E-mail](mailto:danielfdsantos13@outlook.com)
